@@ -1,0 +1,13 @@
+.venv/
+.env
+.env.*
+!.env.example
+.freebuff/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.secrets/
+*.log
+alembic/versions/__pycache__/
+.coverage

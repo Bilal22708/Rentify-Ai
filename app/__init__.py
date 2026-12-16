@@ -1,0 +1,1 @@
+"""Rentify AI backend application."""
